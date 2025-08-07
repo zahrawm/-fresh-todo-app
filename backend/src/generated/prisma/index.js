@@ -122,7 +122,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "C:\\Users\\adamf\\OneDrive\\Documents\\personal project\\to-do-web-app--projects\\src\\generated\\prisma",
+      "value": "C:\\Users\\adamf\\OneDrive\\Desktop\\Assignment 1 and Assignment 2\\todo_task\\fresh-todo-app\\backend\\src\\generated\\prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -136,7 +136,7 @@ const config = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "C:\\Users\\adamf\\OneDrive\\Documents\\personal project\\to-do-web-app--projects\\prisma\\schema.prisma",
+    "sourceFilePath": "C:\\Users\\adamf\\OneDrive\\Desktop\\Assignment 1 and Assignment 2\\todo_task\\fresh-todo-app\\backend\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
@@ -154,7 +154,7 @@ const config = {
     "db": {
       "url": {
         "fromEnvVar": "DATABASE_URL",
-        "value": "postgresql://postgres:admin@localhost:5432/todoapp"
+        "value": "postgresql://neondb_owner:npg_MQStxgT74JVI@ep-dawn-band-a27fy18c-pooler.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
       }
     }
   },
